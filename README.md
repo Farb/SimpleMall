@@ -1,3 +1,5 @@
+
+
 ![](https://img.shields.io/badge/license-MIT-green)
 ## 特点
 > 1. 基于vuejs+axios+vue-router+vant的单页小型商城
@@ -45,6 +47,9 @@ npm run serve
 
 # 生成生产环境静态文件
 npm run build
+
+# 代码检查
+npm run lint
 ```
 
 ## 调整src/config/env.js的配置信息
@@ -88,4 +93,3 @@ dataSources：数据源(local=本地)
 
 
 ```
-
